@@ -15,7 +15,7 @@ Antes de começar, certifique-se de que você tem as seguintes ferramentas insta
 1.  **Clone o Repositório**
     Abra seu terminal e clone o projeto a partir do GitHub:
     ```bash
-    git clone [https://github.com/alenrique/Movies-microservices.git](https://github.com/alenrique/Movies-microservices.git)
+    git clone https://github.com/alenrique/Movies-microservices.git
     ```
 
 2.  **Navegue até a Pasta do Projeto**
@@ -28,7 +28,7 @@ Antes de começar, certifique-se de que você tem as seguintes ferramentas insta
 Com o Docker em execução na sua máquina, utilize um único comando do Docker Compose para construir as imagens dos microsserviços e iniciar todos os containers (API Gateway, Movies Service e MongoDB).
 
 ```bash
-docker-compose up --build
+docker-compose -p henrique-alencar-movies-app up --build
 ```
 
 * A flag `--build` garante que as imagens Docker sejam construídas a partir das versões mais recentes do código-fonte nos `Dockerfile`s.
